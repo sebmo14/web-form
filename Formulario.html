@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+    <h1><u><b>FORMULARIO DE INSCRIPCIÒN</b></u></h1>
+    <fieldset <form action="">
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" name="fecha">
+        </form>
+        <h3>RELACIONAR EL ÁREA A LA QUE SE INSCRIBE</h3>
+        <form action="">
+            <label for="area">Área:</label>
+            <select id="area" name="Areas">
+                <option value="Humanidades">Humanidades</option>
+                <option value="Jurídica">Jurídica</option>
+                <option value="Electivas">Electivas</option>
+            </select>
+        </form>
+        <h3>RELACIONAR LAS ASIGNATURAS A LAS QUE INSCRIBE(Máximo dos)</h3>
+        <form action="">
+            <Label for="materias">Materias</Label> <br>
+            <label for="Derecho">Derecho</label>
+            <input type="checkbox" id="Derecho" name="Derecho"><br>
+            <label for="Constitución">Constitución</label>
+            <input type="checkbox" name="Constitución" id="Constitución"><br>
+            <label for="Medio Ambiente">Medio Ambiente</label>
+            <input type="checkbox" name="Medio Ambiente" id="Medio Ambiente"><br>
+        </form>
+    </fieldset>
+    <fieldset>
+        <form action="">
+            <Label for="Primer Apellido">Primer Apellido:</Label>
+            <input type="text" id="Primer Apellido" name="Primer Apellido">
+            <Label for="Segundo Apellido">Segundo Apellido:</Label>
+            <input type="text" id="Segundo Apellido" name="Segundo Apellido">
+            <label for="Primer Nombre">Primer Nombre:</label>
+            <input type="text" name="nombre1" id="nombre1">
+            <label for="Segundo Nombre">Segundo Nombre:</label>
+            <input type="text" name="Segundo Nombre" id=nombre2"">
+        </form>
+    </fieldset>
+    <fieldset>
+        <form action="">
+            <label for="id">Documento de Identificación:</label>
+            <input type="text" name="id" id="id">
+            <label for="Tipo de Documento">Tipo de Documento:</label>
+            <select name="Tipo de Documento" id="Tipo de Documento">
+                <option value="CC">CC</option>
+                <option value="CE">CE</option>
+            </select><br><br>
+            <label for="Sexo">SEXO:</label>
+            <select name="Sexo" id="Sexo">
+                <option value="Masculino">Masculino</option>
+                <option value="Femenino">Femenino</option>
+            </select><br><br>
+            <label for="Pais">Pais:</label>
+            <select name="Pais" id="Pais">
+                <option value="">-- Seleccione --</option>
+                <option value="Colombia">Colombia</option>
+                <option value="Venezuela">Venezuela</option>
+                <option value="Ecuador">Ecuador</option>
+                <option value="Perú">Perú</option>
+            </select>
+        </form>
+    </fieldset>
+    <fieldset>
+        <h4>FECHA Y LUGAR DE NACIMIENTO</h4>
+        <form action="">
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="fecha" name="fecha"><br><br>
+            <label for="Departamento">Departamento</label>
+            <select name="Departamento" id="Departamento">
+                <option value="">-- Seleccione --</option>
+                <option value="Quindío">Quindío</option>
+                <option value="Antioquia">Antioquia</option>
+                <option value="Cundinamarca">Cundinamarca</option>
+                <option value="Valle del Cauca">Valle del Cauca</option>
+            </select><br><br>
+            <label for="Municipio">Municipio</label>
+            <select name="Municipio" id="Municipio">
+                <option value="">-- Seleccione --</option>
+                <option value="Armenia">Armenia</option>
+                <option value="Medellín">Medellín</option>
+                <option value="Bogotá">Bogotá</option>
+                <option value="Cali">Cali</option>
+            </select>
+        </form>
+    </fieldset>
+    <fieldset>
+        <h4>DIRECCION DE CORRESPONDENCIA</h4>
+        <label for="Departamento2">Departamento:</label>
+        <select name="Departamento2" id="Departamento2">
+            <option value="">-- Seleccione --</option>
+            <option value="Quindío">Quindío</option>
+            <option value="Antioquia">Antioquia</option>
+            <option value="Cundinamarca">Cundinamarca</option>
+            <option value="Valle del Cauca">Valle del Cauca</option>
+        </select><br><br>
+        <label for="Municipio2">Municipio:</label>
+        <select name="Municipio2" id="Municipio2">
+            <option value="">-- Seleccione --</option>
+            <option value="Armenia">Armenia</option>
+            <option value="Medellín">Medellín</option>
+            <option value="Bogotá">Bogotá</option>
+            <option value="Cali">Cali</option>
+        </select><br><br>
+        <label for="Direccion">Direccion:</label>
+        <input type="text" name="Direccion" id="Direccion"><br><br>
+        <label for="Telefono">Telefono:</label>
+        <input type="tel" name="Telefono" id="Telefono"><br><br>
+        <label for="Correo">Correo:</label>
+        <input type="email" name="Correo" id="Correo"><br><br>
+    </fieldset>
+    </fieldset>
+    <fieldset>
+        <h4>DISPONIBILIDAD DE TIEMPO PARA DESARROLLAR LA CÁTEDRA</h4>
+        <form action="">
+            <b>Lunes:</b>
+            <label for="lunes_manana">Mañana</label>
+            <input type="checkbox" name="lunes_manana" id="lunes_manana">
+            <label for="lunes_tarde">Tarde</label>
+            <input type="checkbox" name="lunes_tarde" id="lunes_tarde"><br><br>
+
+            <b>Martes:</b>
+            <label for="martes_manana">Mañana</label>
+            <input type="checkbox" name="martes_manana" id="martes_manana">
+            <label for="martes_tarde">Tarde</label>
+            <input type="checkbox" name="martes_tarde" id="martes_tarde"><br><br>
+
+            <b>Miércoles:</b>
+            <label for="miercoles_manana">Mañana</label>
+            <input type="checkbox" name="miercoles_manana" id="miercoles_manana">
+            <label for="miercoles_tarde">Tarde</label>
+            <input type="checkbox" name="miercoles_tarde" id="miercoles_tarde"><br><br>
+
+            <b>Jueves:</b>
+            <label for="jueves_manana">Mañana</label>
+            <input type="checkbox" name="jueves_manana" id="jueves_manana">
+            <label for="jueves_tarde">Tarde</label>
+            <input type="checkbox" name="jueves_tarde" id="jueves_tarde"><br><br>
+
+            <b>Viernes:</b>
+            <label for="viernes_manana">Mañana</label>
+            <input type="checkbox" name="viernes_manana" id="viernes_manana">
+            <label for="viernes_tarde">Tarde</label>
+            <input type="checkbox" name="viernes_tarde" id="viernes_tarde"><br><br>
+
+            <b>Sábado:</b>
+            <label for="sabado_manana">Mañana</label>
+            <input type="checkbox" name="sabado_manana" id="sabado_manana">
+            <label for="sabado_tarde">Tarde</label>
+            <input type="checkbox" name="sabado_tarde" id="sabado_tarde">
+        </form>
+    </fieldset>
+    <h3>DOCUMENTOS ADJUNTOS A ESTE FORMULARIO</h3>
+    <fieldset>
+        <form action="">
+            <Label>Hoja de Vida:</Label>
+            <input type="file" name="folios" id="folios" width=""> . <br>
+        </form>
+    </fieldset>
+    <h3>CONSTANCIA DE INSCRIPCIÓN</h3>
+    <fieldset>
+        <p>La hoja de vida del profesional, arriba señalado se radicó ante la secretaría del Área Académica de la
+            escuela...</p>
+    </fieldset>
+
+
+</body>
+
+</html>
